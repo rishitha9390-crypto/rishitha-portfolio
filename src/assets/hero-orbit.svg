@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <defs>
+    <radialGradient id="heroGlowA" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b101d" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="280" cy="215" r="200" fill="url(#heroGlowA)"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.14" stroke="#64748b" stroke-width="0.75">
+    <path d="M70 80 H490 M70 140 H490 M70 200 H490 M70 260 H490 M70 320 H490 M70 380 H490"/>
+    <path d="M100 50 V395 M170 50 V395 M240 50 V395 M310 50 V395 M380 50 V395 M450 50 V395"/>
+  </g>
+
+  <!-- Orbital rings -->
+  <ellipse cx="280" cy="220" rx="195" ry="96" transform="rotate(-14 280 220)" stroke="url(#heroStroke)" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="5 6"/>
+  <ellipse cx="280" cy="220" rx="160" ry="72" transform="rotate(18 280 220)" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Main IDE / System Window -->
+  <rect x="88" y="88" width="384" height="252" rx="18" fill="url(#cardGrad)" stroke="url(#heroStroke)" stroke-opacity="0.45" stroke-width="1.4"/>
+  <rect x="88" y="88" width="384" height="36" rx="18" fill="#0f172a" fill-opacity="0.85"/>
+  <path d="M88 124 H472" stroke="#94a3b8" stroke-opacity="0.14"/>
+
+  <!-- Window dots -->
+  <circle cx="112" cy="106" r="4.5" fill="#38bdf8" fill-opacity="0.75"/>
+  <circle cx="128" cy="106" r="4.5" fill="#818cf8" fill-opacity="0.75"/>
+  <circle cx="144" cy="106" r="4.5" fill="#a855f7" fill-opacity="0.75"/>
+  <rect x="200" y="99" width="160" height="14" rx="7" fill="#1e293b" fill-opacity="0.85"/>
+
+  <!-- Code & Architecture lines -->
+  <rect x="112" y="146" width="84" height="8" rx="4" fill="#38bdf8" fill-opacity="0.75"/>
+  <rect x="204" y="146" width="110" height="8" rx="4" fill="#a855f7" fill-opacity="0.55"/>
+  <rect x="128" y="168" width="150" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.35"/>
+  <rect x="128" y="186" width="120" height="7" rx="3.5" fill="#6366f1" fill-opacity="0.45"/>
+  <rect x="128" y="204" width="175" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.28"/>
+
+  <!-- Signal / AI Pipeline Block -->
+  <rect x="112" y="232" width="336" height="86" rx="12" fill="#090d16" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <path d="M138 276 C168 248, 198 302, 232 274 C264 248, 294 298, 330 272 C360 250, 392 284, 422 266" stroke="url(#heroStroke)" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Connected AI Nodes -->
+  <circle cx="138" cy="276" r="5" fill="#38bdf8"/>
+  <circle cx="232" cy="274" r="5" fill="#6366f1"/>
+  <circle cx="330" cy="272" r="5" fill="#a855f7"/>
+  <circle cx="422" cy="266" r="5" fill="#38bdf8"/>
+
+  <!-- Right-side mini telemetry card -->
+  <rect x="336" y="144" width="112" height="70" rx="10" fill="#131c31" stroke="#a855f7" stroke-opacity="0.3"/>
+  <circle cx="362" cy="170" r="10" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="362" cy="170" r="4" fill="#38bdf8"/>
+  <rect x="382" y="164" width="50" height="6" rx="3" fill="#e2e8f0" fill-opacity="0.7"/>
+  <rect x="382" y="176" width="36" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.45"/>
+  <rect x="352" y="194" width="80" height="6" rx="3" fill="url(#heroStroke)" fill-opacity="0.65"/>
+
+  <!-- Floating orbital nodes -->
+  <circle cx="94" cy="186" r="6" fill="#38bdf8" fill-opacity="0.85"/>
+  <circle cx="466" cy="260" r="6" fill="#a855f7" fill-opacity="0.85"/>
+  <circle cx="282" cy="54" r="4.5" fill="#818cf8" fill-opacity="0.85"/>
+</svg>

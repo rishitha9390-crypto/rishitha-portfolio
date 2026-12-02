@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="cvBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#131129"/>
+    </linearGradient>
+    <linearGradient id="cvAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" rx="20" fill="url(#cvBg)"/>
+  <circle cx="520" cy="80" r="130" fill="#38bdf8" fill-opacity="0.12"/>
+  <circle cx="140" cy="300" r="140" fill="#8b5cf6" fill-opacity="0.14"/>
+
+  <!-- Subtle dot pattern -->
+  <g opacity="0.2" fill="#94a3b8">
+    <circle cx="56" cy="48" r="1.5"/><circle cx="80" cy="48" r="1.5"/><circle cx="104" cy="48" r="1.5"/>
+    <circle cx="56" cy="72" r="1.5"/><circle cx="80" cy="72" r="1.5"/><circle cx="104" cy="72" r="1.5"/>
+  </g>
+
+  <!-- Left card: Student Profile -->
+  <rect x="46" y="76" width="174" height="208" rx="16" fill="#0f172a" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.3"/>
+  <circle cx="133" cy="122" r="24" fill="url(#cvAccent)" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="133" cy="117" r="7" fill="#38bdf8"/>
+  <path d="M119 136 C122 128, 144 128, 147 136" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="74" y="162" width="118" height="9" rx="4.5" fill="#e2e8f0" fill-opacity="0.78"/>
+  <rect x="92" y="180" width="82" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.45"/>
+  <rect x="66" y="206" width="60" height="22" rx="11" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <rect x="134" y="206" width="66" height="22" rx="11" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+  <rect x="66" y="240" width="134" height="22" rx="11" fill="url(#cvAccent)" fill-opacity="0.2"/>
+
+  <!-- Connectors -->
+  <path d="M220 154 H268" stroke="url(#cvAccent)" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M220 206 H268" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.8"/>
+
+  <!-- Center card: AI Mentor Core -->
+  <rect x="268" y="54" width="176" height="252" rx="18" fill="#0d1528" fill-opacity="0.96" stroke="url(#cvAccent)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="288" y="76" width="136" height="24" rx="12" fill="#1e293b"/>
+  <circle cx="304" cy="88" r="5" fill="#38bdf8"/>
+  <rect x="318" y="85" width="74" height="6" rx="3" fill="#e2e8f0" fill-opacity="0.75"/>
+
+  <!-- Chat bubbles -->
+  <rect x="288" y="116" width="118" height="44" rx="12" fill="#172554" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <rect x="300" y="129" width="86" height="6" rx="3" fill="#bae6fd" fill-opacity="0.8"/>
+  <rect x="300" y="141" width="62" height="5" rx="2.5" fill="#93c5fd" fill-opacity="0.55"/>
+
+  <rect x="306" y="172" width="118" height="44" rx="12" fill="#2e1065" fill-opacity="0.6" stroke="#a855f7" stroke-opacity="0.4"/>
+  <rect x="318" y="185" width="90" height="6" rx="3" fill="#e9d5ff" fill-opacity="0.8"/>
+  <rect x="318" y="197" width="68" height="5" rx="2.5" fill="#d8b4fe" fill-opacity="0.55"/>
+
+  <rect x="288" y="230" width="136" height="54" rx="12" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.35"/>
+  <rect x="302" y="245" width="108" height="7" rx="3.5" fill="url(#cvAccent)" fill-opacity="0.8"/>
+  <rect x="302" y="260" width="76" height="6" rx="3" fill="#94a3b8" fill-opacity="0.45"/>
+
+  <!-- Right connectors & Path Nodes -->
+  <path d="M444 128 C472 128, 470 106, 496 106" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M444 180 H496" stroke="#6366f1" stroke-width="2"/>
+  <path d="M444 232 C472 232, 470 254, 496 254" stroke="#a855f7" stroke-width="2"/>
+
+  <rect x="496" y="84" width="98" height="44" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <circle cx="516" cy="106" r="6" fill="#38bdf8"/>
+  <rect x="530" y="102" width="48" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+
+  <rect x="496" y="158" width="98" height="44" rx="12" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.45"/>
+  <circle cx="516" cy="180" r="6" fill="#818cf8"/>
+  <rect x="530" y="176" width="48" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+
+  <rect x="496" y="232" width="98" height="44" rx="12" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.45"/>
+  <circle cx="516" cy="254" r="6" fill="#a855f7"/>
+  <rect x="530" y="250" width="48" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+</svg>
